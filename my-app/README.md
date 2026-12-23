@@ -19,6 +19,8 @@ Training overview and the full topic tracker live in the repo root:
 
 - [`../README.md`](../README.md)
 - [`../ROADMAP.md`](../ROADMAP.md)
+- [`../DAY-1.md`](../DAY-1.md)
+- [`../DAY-2.md`](../DAY-2.md)
 
 ## Scripts
 

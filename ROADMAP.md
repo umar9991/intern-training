@@ -10,8 +10,10 @@ Tick a box only after the topic was taught **and** shown in this project.
 - `[~]` Started, not finished (GitHub shows this as unchecked text; we still write it so the note is visible)
 
 **Last updated:** 23 Dec 2026  
-**Current day:** Day 1  
-**Current branch:** `day-1-react-setup-with-vite-react-tailwind`
+**Current day:** Day 2  
+**Current branch:** `day-1-react-setup-with-vite-react-tailwind`  
+**Day 1 notes:** [`DAY-1.md`](./DAY-1.md)  
+**Day 2 notes:** [`DAY-2.md`](./DAY-2.md)
 
 ---
 
@@ -20,8 +22,8 @@ Tick a box only after the topic was taught **and** shown in this project.
 | Module | Covered | Total | Status |
 | --- | ---: | ---: | --- |
 | 0. Project setup | 4 | 4 | Done |
-| 1. React Fundamentals | 3 | 5 | In progress |
-| 2. React Hooks | 0 | 12 | Not started |
+| 1. React Fundamentals | 5 | 5 | Done |
+| 2. React Hooks | 5 | 12 | In progress |
 | 3. Component Communication | 1 | 3 | In progress |
 | 4. Forms & Event Handling | 0 | 3 | Not started |
 | 5. React Router | 0 | 4 | Not started |
@@ -29,7 +31,7 @@ Tick a box only after the topic was taught **and** shown in this project.
 | 7. State Management | 0 | 3 | Not started |
 | 8. Advanced React | 0 | 4 | Not started |
 | 9. Professional Development | 0 | 4 | Not started |
-| **Overall** | **8** | **47** | **Day 1 complete** |
+| **Overall** | **15** | **47** | **Day 2 in progress** |
 
 ---
 
@@ -58,15 +60,21 @@ Components, JSX, Props, State, Events
 - [x] Components
 - [x] JSX
 - [x] Props
-- [ ] State
-- [ ] Events
+- [x] State
+- [x] Events
 
 **Day 1 notes**
 
+- Full lesson: [`DAY-1.md`](./DAY-1.md)
 - A component is a function that returns UI. `StudentCard` and `App` are both components.
 - JSX lets us write HTML-like markup inside JavaScript.
 - Props are inputs. `App` passes `name`, `age`, and `city` into `StudentCard`.
-- State and events are next. `useState` is imported in `StudentCard.jsx`, but it is not used yet.
+
+**Day 2 notes**
+
+- State is component data that can change over time.
+- Events such as `onClick` run a function when the user interacts with the UI.
+- Full lesson: [`DAY-2.md`](./DAY-2.md)
 
 **Where to look in code**
 
@@ -79,11 +87,11 @@ Components, JSX, Props, State, Events
 
 ### useState (State concept)
 
-- [ ] State concept
-- [ ] useState syntax
-- [ ] Counter application
-- [ ] State with strings
-- [ ] State with booleans
+- [x] State concept
+- [x] useState syntax
+- [x] Counter application
+- [x] State with strings
+- [x] State with booleans
 - [ ] State with objects and arrays
 - [ ] State and input fields
 - [ ] Props vs State
@@ -172,6 +180,7 @@ Add a new block after every session. Keep it short: what we taught, which files 
 
 ### Day 1 — 23 Dec 2026
 
+**Notes:** [`DAY-1.md`](./DAY-1.md)  
 **Branch:** `day-1-react-setup-with-vite-react-tailwind`
 
 **Taught**
@@ -200,13 +209,43 @@ Add a new block after every session. Keep it short: what we taught, which files 
 2. Create a new component and reuse it twice.
 3. Explain in one sentence: what is the difference between a component and a prop?
 
-### Day 2 — planned
+### Day 2 — 23 Dec 2026
 
-- [ ] State concept
-- [ ] useState syntax
-- [ ] Counter application
-- [ ] Events (`onClick`)
-- [ ] Props vs State (intro)
+**Notes:** [`DAY-2.md`](./DAY-2.md)
+
+**Taught**
+
+- [x] State concept
+- [x] useState syntax
+- [x] Counter application
+- [x] Events (`onClick`)
+- [x] State with strings
+- [x] State with booleans
+- [ ] State with objects and arrays
+- [ ] State and input fields
+- [ ] Props vs State
+
+**Built / explained**
+
+- Why a normal variable does not re-render the UI
+- `useState` counter
+- Increase, Decrease, and Reset buttons
+- Direct state update vs setter vs functional update
+- String state: change student name
+- Boolean state: show/hide password and dark mode toggle
+
+**Intern practice**
+
+1. Build the Like Button in [`DAY-2.md`](./DAY-2.md).
+2. Keep Likes from going below `0`.
+3. Rebuild the counter without looking at the notes.
+4. Build the Student Profile Toggle from Part 2.
+
+### Day 3 — planned
+
+- [ ] State with objects and arrays
+- [ ] State and input fields
+- [ ] Props vs State
 
 ---
 
